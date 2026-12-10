@@ -47,6 +47,7 @@ Welcome to the AwesomeSylius, which is the place you will find more information 
 - [Jan Czernin: GoPay](https://github.com/czende/gopay-plugin) - [GoPay](https://gopay.com/en/) gateway integration.
 - [Jan Czernin: BalikonosShippingExportPlugin](https://github.com/czende/BalikonosShippingExportPlugin) - [Balikonos](https://balikonos.cz/) ShippingExport integration.
 - [Locastic: HT PayWay](http://github.com/locastic/SyliusHTPayWayPlugin) Sylius HT Payway gateway integration (direct/onsite and offsite) 
+- [OxLabs: OxPay Crypto Payment](https://github.com/Oxchanger/oxpay-sylius) - MIT-licensed crypto payment gateway plugin (USDT, USDC, TON, SOL, BTC) with Non-Custodial & Custodial modes and HMAC-SHA256 webhooks.
 
 #### Work in progress plugins
 
